@@ -116,6 +116,13 @@ docker run -p 8000:8000 mlops-app
 
 ---
 
+
+## Now Avaliable on GC 
+![Try it out](https://rag-ui-806278517927.europe-west1.run.app/)
+
+
+---
+
 ##  Future Improvements
 
 * Add MLflow tracking
