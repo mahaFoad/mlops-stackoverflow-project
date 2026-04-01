@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project demonstrates an end-to-end MLOps pipeline for building an AI-powered assistant that answers StackOverflow questions using Retrieval-Augmented Generation (RAG).
+This project demonstrates an end-to-end LLMOps pipeline for building an AI-powered assistant that answers StackOverflow questions using Retrieval-Augmented Generation (RAG).
 
 
 ---
