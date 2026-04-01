@@ -1,4 +1,4 @@
-# MLOps StackOverflow AI Assistant
+# LLMOps StackOverflow AI Assistant
 
 ## Overview
 
@@ -85,7 +85,7 @@ docker run -p 8000:8000 mlops-app
 ## Features
 
 * AI-powered Q&A system
-* End-to-end MLOps pipeline
+* End-to-end LLMOps pipeline
 * Modular architecture
 * Cloud-ready deployment
 ---
