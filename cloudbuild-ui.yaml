@@ -1,0 +1,13 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args: [
+      'build',
+      '-t',
+      'gcr.io/mlops-stackoverflow-project/rag-ui:latest',
+      '-f',
+      'Dockerfile.ui',
+      '.'
+    ]
+
+images:
+  - 'gcr.io/mlops-stackoverflow-project/rag-ui:latest'
